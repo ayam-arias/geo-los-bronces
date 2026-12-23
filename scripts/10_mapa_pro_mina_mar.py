@@ -76,9 +76,9 @@ try:
     except Exception as ex: log("leyenda", ex)
     e = p.createPictureElement(lo, arcpy.Point(97, 104), os.path.join(B, "manganeso_medido_vs_modelo.png"), "Gráfico"); e.elementWidth = 134; e.elementHeight = 134 * 1439 / 2510; e.elementPositionX = 97; e.elementPositionY = 104
     tx("Medido", 237, 97, 84, 7, 12, True, (27, 127, 92))
-    tx("• Los Almendros, 20-dic: 95,25 mg/L, 476 veces la norma de riego (0,2)\n• San Francisco, 3-dic: 178 mg/L, 890 veces\n• Quinta Normal, 4-dic: 14,45 mg/L, 72 veces\n• Antes de la emergencia, Los Almendros tenía una mediana de 0,64 mg/L", 237, 65, 84, 31, 9)
+    tx("• Los Almendros, 20-dic: 95,25 mg/L, 476 veces la norma de riego (0,2)\n• San Francisco, 3-dic: 178 mg/L, 890 veces (datos hasta el 17-dic, antes de la descarga del 19)\n• Quinta Normal, 4-dic: 14,45 mg/L, 72 veces\n• Antes de la emergencia, Los Almendros tenía una mediana de 0,64 mg/L", 237, 65, 84, 31, 9)
     tx("Modelado, con mucha incertidumbre", 237, 57, 84, 7, 12, True, (90, 40, 130))
-    tx("• Manganeso al mar: 89 a 569 t según las corridas aceptadas; su autor informa 329 t\n• El 20-dic el modelo calcula unos 24 mg/L donde se midieron 95,25", 237, 33, 84, 23, 9)
+    tx("• Manganeso al mar: 89 a 569 t en el 90 % central de las corridas aceptadas (extremos: 40 y 628 t); su autor informa 329 t\n• El 20-dic el modelo calcula unos 24 mg/L donde se midieron 95,25", 237, 33, 84, 23, 9)
     tx("Sin confirmar al 23-dic", 327, 97, 84, 7, 12, True, (140, 28, 19))
     tx("• Metales en el mar: hay muestras de la Armada, sin resultados publicados\n• Fin de la descarga: la empresa dice 20-dic, 23:51; la SMA constató flujo el 21-dic\n• Tranque Pérez Caldera: podría desbordar desde el 31-dic si sigue recibiendo líquidos; el Gobierno no informa falla inminente", 327, 59, 84, 37, 9)
     e = p.createPictureElement(lo, arcpy.Point(327, 54), os.path.join(B, "logo_geoian.png"), "GeoIAN logo"); e.elementWidth = 34; e.elementHeight = 34 * 776 / 900; e.elementPositionX = 327; e.elementPositionY = 54

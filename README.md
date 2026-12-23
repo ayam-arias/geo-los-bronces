@@ -14,7 +14,7 @@ Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descarga
 | ¿Cuál es el valor más alto publicado en el Mapocho? | 95,25 mg/L de manganeso total en Los Almendros, 20-dic: 476 veces la norma de riego (0,2 mg/L) | Medido |
 | ¿Y en el San Francisco? | 178 mg/L, 3-dic: 890 veces la norma | Medido |
 | ¿Cómo estaba el río antes? | Mediana de 0,64 mg/L en Los Almendros (octubre y noviembre) | Medido |
-| ¿Cuánto manganeso llegaría al mar? | 89 a 569 t (percentiles 5 a 95) | Modelado |
+| ¿Cuánto manganeso llegaría al mar? | 89 a 569 t (percentiles 5 a 95); extremos: 40 y 628 t | Modelado |
 | ¿Hay metales de la faena en el mar? | Sin resultados publicados al 23-dic | Sin confirmar |
 
 ## Revisión del modelo de río y mar
@@ -24,7 +24,7 @@ Se corrió de nuevo el modelo de río de [Jorge Álvarez Ossandón](https://gith
 |---|---|
 | Masa que entra al río | El balance de entrada suma 380 t; la corrida calibrada ingresa 668 t |
 | Masa que llega al mar | 327 t con la corrida calibrada (el autor informa 329 t); 186 t solo con el balance |
-| Rango de las 50 corridas aceptadas | 89 a 569 t, mediana 418 t |
+| Rango de las 50 corridas aceptadas | 40 a 628 t; percentiles 5 a 95: 89 a 569 t; mediana 418 t |
 | Observaciones aguas abajo de Los Almendros | 4 de 218, ninguna pasa de Quinta Normal |
 | Contraste con un dato posterior | 20-dic, 10:00: el modelo da 23,5 mg/L (17 a 31); el laboratorio midió 95,25 |
 | "Aporte no informado" de 60 L/s | Es un parámetro de ajuste. El autor aclara que puede ser metal del lecho |
@@ -36,7 +36,7 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 ## Datos
 | Archivo | Contenido |
 |---|---|
-| `data/manganeso_sma.csv` | 140 registros de manganeso total en cuatro puntos, 24-nov a 20-dic |
+| `data/manganeso_sma.csv` | 140 registros de manganeso total en cuatro puntos desde el 24-nov: Los Almendros hasta el 20-dic y los tres del San Francisco hasta el 17-dic |
 | `data/manganeso_medido.geojson` | Máximo y último valor por punto |
 | `data/certeza_por_tramo.geojson` | Río en cinco tramos, según cuánto se ha medido |
 | `data/modelo_los_almendros.json` | Serie modelada, percentiles 5, 50 y 95 |
@@ -45,13 +45,14 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 | `data/eventos_descarga.geojson`, `plantas_agua_potable.geojson`, `espejo_tranque.geojson` | Contexto del caso |
 
 ## Limitaciones
+- Los máximos del San Francisco llegan solo hasta el 17-dic: no incluyen la descarga del 19-dic.
 - Los análisis de la SMA los entrega la empresa, con un laboratorio acreditado.
 - Los valores del 18 al 20-dic se tomaron de Diario Financiero, que cita el expediente de la SMA. La hora solo se conoce para el 20-dic.
 - El Arrayán y Quinta Normal tienen ubicación aproximada.
 - Los datos no se actualizan solos: son una foto revisada al 23-12-2026.
 
 ## Stack
-Leaflet, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `11` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
+Leaflet, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `12` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
 
 ## Fuentes
 - Álvarez Ossandón, J. (2026). *Derrame de Los Bronces: del río al mar* [Código y datos]. GitHub. https://github.com/jaossandon/geociencias-sig
