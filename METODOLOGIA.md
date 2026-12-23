@@ -38,7 +38,7 @@ Situación al 23-12-2026. Autor: Ian Arias Carrasco, Ingeniero en Geomensura y C
 | Mancha modelada en el mar | J. Álvarez Ossandón (2026) | Centro diario de la mancha y rango | Modelado |
 | Muestreos pendientes | Diario Financiero, Portal Agro Chile, Colegio de Biólogos Marinos | Mar y río Maipo, sin resultados | Sin confirmar |
 | Ruta del agua por tramos | OpenStreetMap; Copernicus GLO-30 | Ocho tramos con distancia, cota y pendiente | Cálculo propio |
-| Descargas y derrames | SMA, Rol D-310-2026; acta de Sernageomin y CIPER, vía prensa | Seis eventos; cuatro ubicaciones son estimadas o aproximadas | Documentado |
+| Descargas y derrames | SMA, Rol D-310-2026; acta de Sernageomin y CIPER, vía prensa | Seis eventos; cinco ubicaciones son estimadas o aproximadas | Documentado |
 | Otras muestras de agua | SMA, BioBioChile, Municipalidad de Lo Barnechea | Siete muestras de distintos laboratorios | Medido |
 | Agua del tranque Pérez Caldera | Copernicus Sentinel-1 y Sentinel-2 | Trece contornos, 28-oct a 21-dic | Medición propia |
 | Plantas de agua potable | Aguas Andinas y SISS, vía prensa; ubicación de OpenStreetMap | Cuatro plantas y su situación | Documentado |
