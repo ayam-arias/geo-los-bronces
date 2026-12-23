@@ -6,6 +6,8 @@ Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descarga
 
 **Visor:** https://ayam-arias.github.io/geo-los-bronces/ · **ArcGIS Experience:** https://experience.arcgis.com/experience/5776ccd09f9143e8924338ddcd4cdea9
 
+**Cómo se aborda la emergencia:** https://ayam-arias.github.io/geo-los-bronces/emergencia.html · **Método y fuente de cada capa:** [METODOLOGIA.md](METODOLOGIA.md)
+
 ![Mapa de la mina al mar](docs/mapa_mina_al_mar.jpg)
 
 ## Resultados
