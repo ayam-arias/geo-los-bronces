@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Los Bronces 2026: medido y modelado · GeoIAN</title>
+<meta name="description" content="Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descargas de Los Bronces: qué se midió, qué se modeló y qué falta confirmar.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="assets/styles.css"></head>
+<body>
+<header><img src="assets/geoian-logo.svg" alt="GeoIAN"><div><h1>Los Bronces: de la mina al mar</h1><p>Lo medido, lo modelado y lo que falta confirmar. Datos al 23-12-2026.</p></div></header>
+<div id="mapa" aria-label="Mapa de los ríos San Francisco, Mapocho y Maipo"></div>
+<div id="panel">
+<section><h2>Manganeso en el agua</h2><div class="cifra">
+<b>95,25 mg/L</b><span>Los Almendros, 20-dic: 476 veces la norma de riego (0,2 mg/L) <span class="et med">Medido</span></span>
+<b>178 mg/L</b><span>San Francisco, 3-dic: 890 veces la norma <span class="et med">Medido</span></span>
+<b>89 a 569 t</b><span>Manganeso que llegaría al mar, según las corridas aceptadas del modelo <span class="et mod">Modelado</span></span>
+<b>Sin dato</b><span>Metales en el mar: hay muestras de la Armada, sin resultados publicados <span class="et sin">Sin confirmar</span></span></div>
+<p class="nota">Antes de la emergencia, Los Almendros ya tenía una mediana de 0,64 mg/L (octubre y noviembre).</p></section>
+<section><h2>Capas</h2><div id="capas"></div>
+<div id="tiempo" hidden><label for="t">Centro de la mancha según el modelo: <b id="td"></b></label><input id="t" type="range" min="0" step="1"><p class="nota" id="tn"></p></div></section>
+<section><h2>Medido frente a modelado</h2><div class="lienzo"><canvas id="g" role="img" aria-label="Manganeso medido y modelado en Los Almendros. El 20 de diciembre se midieron 95,25 miligramos por litro y el modelo calculó unos 24."></canvas></div>
+<p class="nota">Escala logarítmica. El 20-dic a las 10:00 el modelo calcula unos 24 mg/L; el laboratorio midió 95,25 a las 10:06.</p></section>
+<section><h2>Qué revisamos del modelo</h2><ul>
+<li>El autor informa 329 t al mar. Las 50 corridas aceptadas dan entre 89 y 569 t (percentiles 5 a 95).</li>
+<li>El balance de entrada suma 380 t; la corrida calibrada ingresa 668 t. Solo con el balance llegarían 186 t.</li>
+<li>El "aporte no informado" de 60 L/s es un valor de ajuste, no una observación. El autor aclara que puede ser metal del lecho.</li>
+<li>De las 218 observaciones usadas, solo cuatro están aguas abajo de Los Almendros, y ninguna pasa de Quinta Normal.</li>
+<li>En el mar, dos simulaciones de RedOcean con distintas corrientes dan resultados diferentes.</li></ul></section>
+<section><h2>Tranque Pérez Caldera</h2><p style="margin:0">Una minuta del Gobierno advierte que podría desbordar entre el 31-dic y la primera semana de enero si sigue recibiendo líquidos. La empresa dice que cortó el ingreso y Sernageomin lo verifica. El ministro de Minería señaló que los antecedentes no indican una falla inminente.</p><p class="nota">Fuentes: <a href="https://www.ex-ante.cl/nacional/los-bronces-minuta-riesgo-critico-desborde/">Ex-Ante</a>, <a href="https://www.emol.com/noticias/Nacional/2026/12/23/1220792/derrames-tranque-perez-caldera-mapocho.html">Emol</a> (23-12-2026).</p></section>
+<section><h2>Más visores</h2><div class="bot"><a href="https://experience.arcgis.com/experience/5776ccd09f9143e8924338ddcd4cdea9">ArcGIS Experience del caso</a><a href="https://ayam-arias.github.io/chile-3d/#caso-los-bronces">Chile 3D</a><a href="https://ayam-arias.github.io/geo-sqm/">SQM 3D</a><a href="https://ayam-arias.github.io/geo-cencosud/">Geo Cencosud</a><a href="https://ayam-arias.github.io/gnss-cti00335/">GNSS CTI00335</a><a href="https://ayam-arias.github.io">Portafolio</a></div></section>
+<footer><img src="assets/geoian-logo.svg" alt=""><p>GeoIAN · Ian Arias Carrasco, Ingeniero en Geomensura y Cartografía · <a href="https://github.com/ayam-arias">GitHub</a> · <a href="https://www.linkedin.com/in/ian-arias-carrasco/">LinkedIn</a> · <a href="https://ayam-arias.github.io">Portafolio</a></p>
+<p>Fuentes: SMA (MP-016-2026), Gobierno de Santiago, Diario Financiero, OpenStreetMap (ODbL), Copernicus Sentinel. Modelo de río y mar: <a href="https://github.com/jaossandon/geociencias-sig/tree/main/derrame-mapocho-oceano">Jorge Álvarez Ossandón</a>.</p>
+<p>Trabajo independiente con datos públicos; no es un documento oficial. Paleta inspirada en fach.mil.cl; sitio personal sin vínculo oficial con la FACH.</p></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script><script src="assets/app.js"></script>
+</body></html>
