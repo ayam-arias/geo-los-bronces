@@ -83,4 +83,4 @@ GeoIAN · **Ian Arias Carrasco**, Ingeniero en Geomensura y Cartografía · [Git
 
 Otros visores: [Chile 3D](https://ayam-arias.github.io/chile-3d/) · [SQM 3D](https://ayam-arias.github.io/geo-sqm/) · [Geo Cencosud](https://ayam-arias.github.io/geo-cencosud/)
 
-Trabajo independiente con datos públicos; no es un documento oficial. Paleta inspirada en fach.mil.cl; sitio personal sin vínculo oficial con la FACH.
+Trabajo independiente con datos públicos; no es un documento oficial.
