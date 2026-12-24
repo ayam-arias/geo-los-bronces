@@ -1,0 +1,730 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.13645,
+-34.11274
+]
+},
+"properties": {
+"id": "0073-RM",
+"nombre": "Caren",
+"faena": "El Teniente",
+"empresa": "Codelco",
+"tipo": "Embalse",
+"recurso": "Cobre-molibdeno",
+"comuna": "Alhué",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 3288000000,
+"ha": 2426.9,
+"dist_ruta_km": 62.1,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.79004,
+-33.03637
+]
+},
+"properties": {
+"id": "0067-RM",
+"nombre": "Ovejeria",
+"faena": "Andina",
+"empresa": "Codelco",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 1930000000,
+"ha": 1268.2,
+"dist_ruta_km": 41.7,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.72496,
+-33.13261
+]
+},
+"properties": {
+"id": "0703-RM",
+"nombre": "Las Tortolas",
+"faena": "Los Bronces",
+"empresa": "Anglo American Sur S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Colina",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 1000000000,
+"ha": 1170.3,
+"dist_ruta_km": 30.5,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.24246,
+-32.97947
+]
+},
+"properties": {
+"id": "0065-5C",
+"nombre": "Los Leones",
+"faena": "Andina",
+"empresa": "Codelco",
+"tipo": "Embalse",
+"recurso": "Cobre-molibdeno",
+"comuna": "Los Andes",
+"region": "Valparaíso",
+"estado": "Inactivo",
+"ton_autorizado": 210000000,
+"ha": 268.8,
+"dist_ruta_km": 23.2,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.25471,
+-32.99868
+]
+},
+"properties": {
+"id": "0066-5C",
+"nombre": "Piuquenes",
+"faena": "Andina",
+"empresa": "Codelco",
+"tipo": "Tranque de relave",
+"recurso": "Cobre-molibdeno",
+"comuna": "Los Andes",
+"region": "Valparaíso",
+"estado": "Inactivo",
+"ton_autorizado": 33000000,
+"ha": 120.8,
+"dist_ruta_km": 20.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.04028,
+-34.04696
+]
+},
+"properties": {
+"id": "0767-RM",
+"nombre": "Tranque En Pasta",
+"faena": "Alhue",
+"empresa": "Minera Florida Ltda.",
+"tipo": "En pasta",
+"recurso": "Oro-zinc",
+"comuna": "Alhué",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 17370000,
+"ha": 88.9,
+"dist_ruta_km": 52.4,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.83126,
+-33.1439
+]
+},
+"properties": {
+"id": "0759-RM",
+"nombre": "Tranque Relave 1-2-3-4",
+"faena": "Cerro Blanco",
+"empresa": "Cemento Polpaico S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Caliza",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 12397500,
+"ha": 58.2,
+"dist_ruta_km": 30.0,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.34266,
+-33.22076
+]
+},
+"properties": {
+"id": "0700-RM",
+"nombre": "Perez-Caldera 2",
+"faena": "Los Bronces",
+"empresa": "Anglo American Sur S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lo Barnechea",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 45500000,
+"ha": 44.2,
+"dist_ruta_km": 0.1,
+"en_san_francisco": "Sí"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.82535,
+-33.17293
+]
+},
+"properties": {
+"id": "0760-RM",
+"nombre": "Tranque Relave 5",
+"faena": "Cerro Blanco",
+"empresa": "Cemento Polpaico S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Carbonato de calcio",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 9570000,
+"ha": 43.6,
+"dist_ruta_km": 26.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.03178,
+-34.04289
+]
+},
+"properties": {
+"id": "0765-RM",
+"nombre": "Tranque De Relave Adosado",
+"faena": "Alhue",
+"empresa": "Minera Florida Ltda.",
+"tipo": "Tranque de relave",
+"recurso": "Oro-zinc",
+"comuna": "Alhué",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 8100000,
+"ha": 41.8,
+"dist_ruta_km": 51.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.81448,
+-33.46123
+]
+},
+"properties": {
+"id": "0761-RM",
+"nombre": "La Africana 1-2",
+"faena": "Planta La Africana",
+"empresa": "Minera Nueva Pudahuel",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Pudahuel",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 1450000,
+"ha": 35.8,
+"dist_ruta_km": 0.4,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.03116,
+-34.0378
+]
+},
+"properties": {
+"id": "0766-RM",
+"nombre": "Tranque De Relave Unificado",
+"faena": "Alhue",
+"empresa": "Minera Florida Ltda.",
+"tipo": "Tranque de relave",
+"recurso": "Oro-zinc",
+"comuna": "Alhué",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 8800000,
+"ha": 30.3,
+"dist_ruta_km": 51.2,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.34128,
+-33.21198
+]
+},
+"properties": {
+"id": "0701-RM",
+"nombre": "Los Piches",
+"faena": "Los Bronces",
+"empresa": "Anglo American Sur S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lo Barnechea",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 45500000,
+"ha": 25.2,
+"dist_ruta_km": 0.1,
+"en_san_francisco": "Sí"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.34045,
+-33.20517
+]
+},
+"properties": {
+"id": "0699-RM",
+"nombre": "Perez-Caldera 1",
+"faena": "Los Bronces",
+"empresa": "Anglo American Sur S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lo Barnechea",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 18000000,
+"ha": 11.9,
+"dist_ruta_km": 0.0,
+"en_san_francisco": "Sí"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.89122,
+-33.00317
+]
+},
+"properties": {
+"id": "0770-RM",
+"nombre": "Nogaz",
+"faena": "Planta Rungue",
+"empresa": "Nogaz Limitada",
+"tipo": "Acopio",
+"recurso": "Cobre",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 1080000,
+"ha": 8.9,
+"dist_ruta_km": 46.4,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.90246,
+-33.10235
+]
+},
+"properties": {
+"id": "0758-RM",
+"nombre": "Msp 2",
+"faena": "Planta Polcura Integrada",
+"empresa": "Minera San Pedro S.A",
+"tipo": "Filtrado",
+"recurso": "Cobre",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": null,
+"ha": 8.4,
+"dist_ruta_km": 35.9,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.83887,
+-33.25561
+]
+},
+"properties": {
+"id": "0502-RM",
+"nombre": "Tranque De Relave 1-Prisma De Seguridad-Cierre Mejorado",
+"faena": "Planta Batuco",
+"empresa": "Cemin",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lampa",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 250000,
+"ha": 8.0,
+"dist_ruta_km": 18.0,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.92757,
+-33.10539
+]
+},
+"properties": {
+"id": "0769-RM",
+"nombre": "San Francisco",
+"faena": "Planta San Francisco",
+"empresa": "Alma Minerals (Ex Reciclomet)",
+"tipo": "Embalse",
+"recurso": "Cobre",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 9502,
+"ha": 7.7,
+"dist_ruta_km": 36.3,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.80862,
+-33.46437
+]
+},
+"properties": {
+"id": "0762-RM",
+"nombre": "La Farfana",
+"faena": "Planta La Africana",
+"empresa": "Minera Nueva Pudahuel",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Maipú",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 181082,
+"ha": 7.5,
+"dist_ruta_km": 0.3,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.91336,
+-33.10348
+]
+},
+"properties": {
+"id": "0757-RM",
+"nombre": "Embalse De Relaves",
+"faena": "Planta Polcura Integrada",
+"empresa": "Minera San Pedro S.A",
+"tipo": "Embalse",
+"recurso": "Cobre",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Activo",
+"ton_autorizado": 208200,
+"ha": 7.2,
+"dist_ruta_km": 36.1,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.33975,
+-33.19993
+]
+},
+"properties": {
+"id": "0702-RM",
+"nombre": "Copihue",
+"faena": "Los Bronces",
+"empresa": "Anglo American Sur S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lo Barnechea",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 45500000,
+"ha": 6.9,
+"dist_ruta_km": 0.0,
+"en_san_francisco": "Sí"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.94354,
+-33.07621
+]
+},
+"properties": {
+"id": "0763-RM",
+"nombre": "Anita 1-2",
+"faena": "Planta Anita",
+"empresa": "Luis Donoso Sarmiento",
+"tipo": "Acopio",
+"recurso": "Oro",
+"comuna": "Tiltil",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 5242,
+"ha": 2.8,
+"dist_ruta_km": 39.9,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.83545,
+-33.25642
+]
+},
+"properties": {
+"id": "0501-RM",
+"nombre": "Embalse De Relaves",
+"faena": "Planta Batuco",
+"empresa": "Cemin",
+"tipo": "Embalse",
+"recurso": "Cobre",
+"comuna": "Lampa",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": 39954,
+"ha": 1.6,
+"dist_ruta_km": 17.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.9591,
+-33.85021
+]
+},
+"properties": {
+"id": "0764-RM",
+"nombre": "Tranque De Relave",
+"faena": "Los Maquis De Rangue (Ex Planta Aculeo)",
+"empresa": "Oscar Cuevas Contreras",
+"tipo": "Acopio",
+"recurso": "Oro",
+"comuna": "Paine",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 35050,
+"ha": 1.5,
+"dist_ruta_km": 29.4,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.83642,
+-33.25586
+]
+},
+"properties": {
+"id": "0503-RM",
+"nombre": "Tranque De Relave 2",
+"faena": "Planta Batuco",
+"empresa": "Cemin",
+"tipo": "Tranque de relave",
+"recurso": "Cobre",
+"comuna": "Lampa",
+"region": "Metropolitana",
+"estado": "Inactivo",
+"ton_autorizado": null,
+"ha": 1.3,
+"dist_ruta_km": 17.9,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-70.91691,
+-34.03004
+]
+},
+"properties": {
+"id": "0373-RM",
+"nombre": "Tranque De Relave",
+"faena": "Planta El Membrillo",
+"empresa": "Servicios Y Operaciones Mineras Del Norte S.A.",
+"tipo": "Tranque de relave",
+"recurso": "Oro",
+"comuna": "Alhué",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 173000,
+"ha": 1.0,
+"dist_ruta_km": 48.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.09503,
+-33.6154
+]
+},
+"properties": {
+"id": "0772-RM",
+"nombre": "Los Carreras",
+"faena": "Planta Los Carreras",
+"empresa": "Desconocido",
+"tipo": "Acopio",
+"recurso": "Oro",
+"comuna": "Melipilla",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 225,
+"ha": 1.0,
+"dist_ruta_km": 18.8,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.14497,
+-33.42318
+]
+},
+"properties": {
+"id": "0768-RM",
+"nombre": "Lo Aguila",
+"faena": "Planta Lo Aguila",
+"empresa": "Luis Ramirez Valle",
+"tipo": "Acopio",
+"recurso": "Oro",
+"comuna": "Curacaví",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 21000,
+"ha": 0.6,
+"dist_ruta_km": 29.6,
+"en_san_francisco": "No"
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+-71.09473,
+-33.61454
+]
+},
+"properties": {
+"id": "0771-RM",
+"nombre": "Gringo Tichagua",
+"faena": "Ex Planta Del Gringo Tichagua",
+"empresa": "Desconocido",
+"tipo": "Acopio",
+"recurso": "Oro",
+"comuna": "Melipilla",
+"region": "Metropolitana",
+"estado": "Abandonado",
+"ton_autorizado": 150,
+"ha": 0.5,
+"dist_ruta_km": 18.7,
+"en_san_francisco": "No"
+}
+}
+]
+}

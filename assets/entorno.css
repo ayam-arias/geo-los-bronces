@@ -1,0 +1,8 @@
+h3{font-size:15px;margin:14px 0 6px}.ofi{background:var(--accent)}.lienzo.bajo{height:210px;margin-top:10px}.ref{font-size:13px}p{overflow-wrap:anywhere}
+.cifra+p,.cifra+.lienzo{margin-top:10px}
+#tr h3{margin-top:12px}.fila{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;margin:5px 0;padding:8px 10px;min-height:44px}.fila small{color:var(--muted);grid-column:1/-1;font-size:12.5px}.fila em{font-style:normal;font-size:12.5px;font-weight:600}
+details summary{cursor:pointer;min-height:40px;padding:8px 0;color:var(--accent)}
+#sat input{background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:7px;font:inherit;color-scheme:dark}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 4px;border-bottom:1px solid var(--border)}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600}
+.panel header{display:none}.panel body{grid-template-rows:1fr;grid-template-areas:"p m"}
+@media(max-width:820px){#mapa{height:46vh}}

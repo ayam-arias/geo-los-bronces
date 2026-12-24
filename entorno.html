@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relaves, glaciares, nieve y El Niño en Los Bronces · GeoIAN</title>
+<meta name="description" content="Relaves de la Región Metropolitana, glaciares cercanos a la minería, deshielo, lluvia y El Niño 2026 en torno a Los Bronces.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/entorno.css"></head>
+<body>
+<header><a href="./"><img src="assets/geoian-logo.svg" alt="GeoIAN, ir al visor"></a><div><h1>Relaves, glaciares, nieve y El Niño</h1><p>El entorno de Los Bronces. Datos al 24-12-2026.</p></div></header>
+<div id="mapa" aria-label="Mapa de relaves, glaciares y nieve"></div>
+<div id="panel">
+<section><h2>Situación al 24 de diciembre</h2><ul>
+<li>El 23-dic, Sernageomin ordenó clausurar temporalmente la faena: cuatro medidas de seguridad vencieron sin cumplirse (<a href="https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/sernageomin-ordena-clausurar-la-operacion-de-los-bronces-hasta-cumplir-disposiciones-de-seguridad.shtml">BioBioChile, 2026</a>).</li>
+<li>El tranque Pérez Caldera está cerca del 97 % de su capacidad. Ya no recibe líquidos, pero falta bombear lo acumulado.</li>
+<li>La empresa reconoce que su sistema de aguas sigue vulnerable al deshielo y afirma que el tranque no presenta riesgo en las condiciones actuales (<a href="https://www.elmostrador.cl/noticias/pais/2026/12/24/a-casi-un-mes-de-los-derrames-anglo-american-admite-que-sistema-de-aguas-sigue-vulnerable">El Mostrador, 2026</a>).</li>
+<li>El Gobierno espera el máximo de deshielo entre el 10 y el 15 de enero (<a href="https://www.latercera.com/nacional/noticia/emergencia-en-los-bronces-tranque-perez-caldera-dejara-de-recibir-liquidos-y-gobierno-alerta-por-peak-de-deshielos-a-mediados-de-enero/">La Tercera, 2026</a>).</li></ul></section>
+<section><h2>Capas del mapa</h2><div id="capas"></div>
+<div id="sat" hidden><label for="fs">Fecha de la imagen satelital</label> <input id="fs" type="date" min="2026-06-01"><p class="nota">NASA VIIRS, falso color: la nieve y el hielo se ven celestes; las nubes, blancas.</p></div></section>
+<section id="nieve"><h2>Nieve: cuánto se derritió en noviembre</h2><div class="cifra"><b>62,6 km²</b><span>con nieve el 8-nov en la cuenca del río San Francisco (46 %)</span><b>39,4 km²</b><span>el 28-nov (29 %). Entre ambas fechas hubo una ola de calor <span class="et med">Medición propia</span></span></div>
+<div class="lienzo bajo"><canvas id="gn" role="img" aria-label="Porcentaje de superficie con nieve por altura, 8 y 28 de noviembre"></canvas></div>
+<p class="nota">Sentinel-2, índice de nieve NDSI mayor que 0,4. Con umbrales de 0,3 a 0,5 el resultado va de 59,7 a 65,3 km² y de 36,8 a 41,8 km². La superficie no indica cuánta agua contiene la nieve.</p></section>
+<section id="nino"><h2>El Niño 2026</h2><div class="cifra"><b>+2,73 °C</b><span>sobre lo normal en el Pacífico (Niño 3.4), septiembre a noviembre. Es el trimestre más alto de la serie de NOAA desde 1950; el máximo anterior fue +2,59 °C (2015-16) <span class="et ofi">Oficial</span></span></div>
+<div class="lienzo"><canvas id="go" role="img" aria-label="Índice de El Niño por trimestre en 1982, 1997, 2015 y 2026"></canvas></div>
+<p class="nota">El Niño aumenta la probabilidad de inviernos con más nieve en Chile central. La DMC prevé un verano con lluvias sobre lo normal en la Región Metropolitana.</p></section>
+<section id="lluvia"><h2>Lluvia y nieve en la mina</h2><div class="lienzo"><canvas id="gc" role="img" aria-label="Precipitación diaria estimada en la zona de la mina, octubre a diciembre de 2026, con las fechas de las descargas"></canvas></div>
+<p class="nota">Rombos rojos: descargas documentadas. Una coincidencia de fechas no prueba la causa.</p>
+<ul><li>Octubre acumuló unos 307 mm, casi todo como nieve, y noviembre 33 mm.</li><li>Del 10 al 13-dic cayeron cerca de 71 mm según Open-Meteo, pero 27 mm según NASA POWER. Son modelos, no pluviómetros: ambos muestran la tormenta, pero el monto es incierto.</li></ul>
+<h3>Pronóstico para la mina</h3><div id="pron" aria-live="polite"><p class="nota">Cargando pronóstico...</p></div></section>
+<section><h2>Por qué importa el deshielo</h2><ul>
+<li>Al 31-ago, la ruta de nieve Laguna Negra, en la cuenca del Maipo, tenía 670 mm de agua, frente a un promedio de 477 mm: 40 % más (<a href="https://portalinnova.cl/reportaje-el-nino-y-las-reservas-de-nieve-los-desafios-para-la-seguridad-hidrica-de-chile-en-la-temporada-2026-2027/">Portal Innova, con datos de la DGA, 2026</a>).</li>
+<li>En la ola de calor del 8 al 18-nov, la nieve derretida en la cuenca alta del Maipo aportó 6,5 veces más agua que la lluvia, según un modelo (<a href="https://www.cr2.cl/analisis-cr2-el-nino-2026-de-cara-al-verano-nieve-olas-de-calor-y-crecidas-estivales/">Alvarez-Garreton et al., 2026</a>).</li>
+<li>El agua limpia que toca la faena queda como agua de contacto y hay que tratarla. La operación puede tratar cerca de 4.500 m³ por hora (La Tercera, 2026).</li></ul></section>
+<section id="relaves"><h2>Relaves</h2><p style="margin:0 0 8px">La Región Metropolitana tiene <b>27 depósitos</b>: 7 activos, 11 inactivos y 9 abandonados. Toque uno para verlo en el mapa.</p><div id="tr"></div>
+<p class="nota">Fuente: Sernageomin, Catastro 2026. Estar cerca del río no significa que contamine. En Los Bronces, el catastro repite 45,5 millones de toneladas en tres depósitos, por lo que no deben sumarse. Pérez Caldera figura como "inactivo", aunque recibió líquidos en esta emergencia.</p></section>
+<section id="glaciares"><h2>Glaciares y minería</h2><p style="margin:0 0 8px"><b>Intervención documentada</b> por Brenning y Azócar (2010), con mediciones de 1997 para Los Bronces y desde 1980 para Andina:</p><ul>
+<li>Los Bronces: unos 0,8 km² de glaciares rocosos removidos, cubiertos por estériles o alterados por caminos, de 1,9 km² originales.</li><li>Codelco Andina: 1,32 km² removidos y 0,78 km² intervenidos, de 2,6 km² originales.</li></ul>
+<p><b>Glaciares que hoy están cerca</b> de instalaciones de Los Bronces y Andina:</p><div class="cifra"><b>73</b><span>a menos de 2 km (13,2 km²); 71 son glaciares rocosos</span><b>248</b><span>a menos de 5 km (47,4 km²)</span><b>50</b><span>en la cuenca del San Francisco (8,6 km²), todos rocosos</span></div>
+<p class="nota">Inventario DGA 2022. La cercanía indica exposición, no daño comprobado. La Región Metropolitana tiene 1.254 glaciares (450 km²).</p></section>
+<section><h2>Siga el tranque por satélite</h2><p style="margin:0">Imagine-IT reunió siete imágenes de Pérez Caldera: Sentinel-2 del 14-oct, 13-nov, 28-nov, 3-dic y 8-dic, y radar Sentinel-1 del 21 y 22-dic. No publicó superficies. Coincide en que una imagen no permite conocer la química del agua ni la estabilidad del muro (<a href="https://www.imagine-it.cl/single-post/los-bronces-sat%C3%A9lites-siguen-el-tranque-p%C3%A9rez-caldera">Imagine-IT, 2026</a>).</p>
+<p class="nota">En este estudio, el agua del tranque pasó de 12,0 ha (8-nov) a 28,4 ha (15-dic) y a 26,8 ha (21-dic).</p></section>
+<section><h2>Referencias</h2><ul class="ref">
+<li>Alvarez-Garreton, C., Garcés-Figueroa, H., Boisier, J. P., Garreaud, R., Zambrano-Bigiarini, M. y Vergara, I. (2026, 16 de diciembre). <i>El Niño 2026 de cara al verano: nieve, olas de calor y crecidas estivales</i>. CR2. <a href="https://www.cr2.cl/analisis-cr2-el-nino-2026-de-cara-al-verano-nieve-olas-de-calor-y-crecidas-estivales/">Enlace</a></li>
+<li>Brenning, A. y Azócar, G. F. (2010). Minería y glaciares rocosos: impactos ambientales, antecedentes políticos y legales, y perspectivas futuras. <i>Revista de Geografía Norte Grande</i>, (47), 143-158. <a href="https://www.redalyc.org/pdf/300/30015379008.pdf">Enlace</a></li>
+<li>Dirección General de Aguas. (2022). <i>Inventario Público de Glaciares</i>. <a href="https://dga.mop.gob.cl/mapoteca-digital/">Enlace</a></li>
+<li>Dirección Meteorológica de Chile. (2026, 1 de diciembre). <i>Boletín de tendencias climáticas N° 235</i>. <a href="https://climatologia.meteochile.gob.cl/publicaciones/boletinTendenciasClimaticas/boletinTendenciasClimaticas-202611.pdf">Enlace</a></li>
+<li>NASA. (2026). <i>POWER</i> y <i>GIBS, VIIRS NOAA-20</i>. <a href="https://power.larc.nasa.gov/">Enlace</a></li>
+<li>NOAA Climate Prediction Center. (2026). <i>Oceanic Niño Index</i>. <a href="https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt">Enlace</a></li>
+<li>Open-Meteo. (2026). <i>Historical Weather API</i> y <i>Forecast API</i> (CC BY 4.0). <a href="https://open-meteo.com/">Enlace</a></li>
+<li>Sernageomin. (2026). <i>Catastro de depósitos de relaves 2026</i>. <a href="https://services1.arcgis.com/OyjvVdFTl5hfSdX3/arcgis/rest/services/Catastro_Relaves_Dashboard/FeatureServer">Enlace</a></li></ul>
+<p class="nota">Contiene datos Copernicus Sentinel modificados (2026).</p></section>
+<section><h2>Más visores</h2><div class="bot"><a href="./">Visor de la mina al mar</a><a href="emergencia.html">Cómo se aborda la emergencia</a><a href="https://experience.arcgis.com/experience/5776ccd09f9143e8924338ddcd4cdea9">ArcGIS Experience</a><a href="https://ayam-arias.github.io/chile-3d/#caso-los-bronces">Chile 3D</a><a href="https://ayam-arias.github.io/geo-sqm/">SQM 3D</a><a href="https://ayam-arias.github.io/geo-cencosud/">Geo Cencosud</a><a href="https://ayam-arias.github.io">Portafolio</a></div></section>
+<footer><img src="assets/geoian-logo.svg" alt=""><p>GeoIAN · Ian Arias Carrasco, Ingeniero en Geomensura y Cartografía · <a href="https://github.com/ayam-arias/geo-los-bronces">GitHub</a> · <a href="https://www.linkedin.com/in/ian-arias-carrasco/">LinkedIn</a> · <a href="https://ayam-arias.github.io">Portafolio</a></p><p>Trabajo independiente con datos públicos; no es un documento oficial. Paleta inspirada en fach.mil.cl; sitio personal sin vínculo oficial con la FACH.</p></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script><script src="assets/entorno.js"></script>
+</body></html>
