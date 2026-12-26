@@ -1,10 +1,14 @@
 # Los Bronces 2026: de la mina al mar
 
-![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-21A9D8) ![Datos](https://img.shields.io/badge/datos%20al-24--12--2026-E8772A)
+![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-21A9D8) ![Datos](https://img.shields.io/badge/datos%20al-26--12--2026-E8772A)
 
 Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descargas de la mina Los Bronces. Separa tres cosas que suelen mezclarse: **lo medido, lo modelado y lo que falta confirmar**.
 
 **Visor:** https://ayam-arias.github.io/geo-los-bronces/ · **ArcGIS Experience:** https://experience.arcgis.com/experience/5776ccd09f9143e8924338ddcd4cdea9
+
+**La historia en mapas, paso a paso:** https://ayam-arias.github.io/geo-los-bronces/historia.html
+
+**Chile: 104.396 concesiones y 828 relaves junto al agua:** https://ayam-arias.github.io/geo-los-bronces/chile.html
 
 **Relaves, glaciares, nieve y El Niño:** https://ayam-arias.github.io/geo-los-bronces/entorno.html
 
@@ -24,6 +28,17 @@ Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descarga
 | ¿Qué tan fuerte es El Niño? | +2,73 °C en septiembre-noviembre, el trimestre más alto de la serie de NOAA desde 1950 | Oficial |
 | ¿Cuántos relaves tiene la región? | 27: 7 activos, 11 inactivos y 9 abandonados | Oficial |
 | ¿Cuántos glaciares hay a menos de 2 km de Los Bronces y Andina? | 73 (13,2 km²), 71 de ellos rocosos | Cálculo propio |
+
+## Escala nacional
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuánto territorio tiene al menos una concesión minera? | 26,6 % (constituidas y en trámite, sin contar dos veces las superpuestas) |
+| ¿Cuántas concesiones? | 104.396: 64.576 de explotación y 18.647 de exploración constituidas, y 21.173 en trámite |
+| ¿Cuántos relaves están a menos de 2 km de un río, estero o lago con nombre? | 333 de 828 |
+| ¿Y de un sistema de agua potable rural? | 118 |
+| ¿Cuántos lagos y lagunas tocan una concesión? | 465 de 2.067 |
+
+Una concesión es un derecho sobre el subsuelo: no es una mina ni una fuente de contaminación. La cercanía indica exposición, no daño ni pronóstico.
 
 ## Revisión del modelo de río y mar
 Se corrió de nuevo el modelo de río de [Jorge Álvarez Ossandón](https://github.com/jaossandon/geociencias-sig/tree/main/derrame-mapocho-oceano), un trabajo reproducible con datos y código abiertos.
@@ -54,6 +69,13 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 | `data/relaves_rm.geojson` | Los 27 relaves de la Región Metropolitana y dos de Codelco Andina (Sernageomin, 2026) |
 | `data/glaciares.geojson` | 436 glaciares con su distancia a la minería (DGA, 2022) |
 | `data/nieve.json`, `data/nieve_noviembre.png` | Nieve del 8 y del 28-nov, Sentinel-2 |
+| `data/muestras_oficiales.csv` | 48 muestras de DGA, Achipia, SISS y Gobierno de Santiago, con enlace a cada informe |
+| `data/bocatomas_mapocho.geojson` | 23 tomas de riego del Mapocho (CNR). La orden de cierre habló de 19 |
+| `data/concesiones.pmtiles` | Concesiones vigentes y en trámite, sin nombres ni RUT de titulares (Sernageomin, 21-04-2026) |
+| `data/comunas_concesiones.geojson`, `resumen_regional.csv` | Superficie con concesión y relaves, por comuna y región |
+| `data/relaves_chile.geojson` | 828 relaves con distancia al río, lago y agua potable rural más cercanos |
+| `data/sma_mineria.geojson` | 185 expedientes de la SMA en minería y áridos, iniciados hasta abril de 2025 |
+| `data/lagos_con_concesion.geojson`, `humedales_urbanos.geojson`, `casos_chile.geojson` | Cuerpos de agua y once casos documentados |
 | `data/clima.json` | Lluvia y nieve diarias (Open-Meteo) e índice de El Niño (NOAA) |
 
 ## Limitaciones
@@ -63,12 +85,22 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 - El Arrayán y Quinta Normal tienen ubicación aproximada.
 - La cercanía de un glaciar o relave indica exposición, no daño comprobado.
 - La lluvia y la nieve diarias son de modelos, no de pluviómetros.
-- Solo el pronóstico y la imagen de NASA se actualizan solos. El resto es una revisión al 24-12-2026.
+- Solo el pronóstico y la imagen de NASA se actualizan solos. El resto es una revisión al 26-12-2026.
+
+- El servicio abierto de concesiones llega al 21-04-2026. No incluye los pedimentos posteriores.
+- Las distancias son en línea recta y no siguen la pendiente. La red de ríos de la DGA es de 2012.
 
 ## Stack
-Leaflet, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `12` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
+Leaflet, MapLibre, PMTiles, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `12` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
 
 ## Fuentes
+- Achipia. (2026). *Minuta técnica de evaluación de riesgo N° 12*. https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf
+- Dirección General de Aguas. (2026). *Informe de ensayo 405/26*. https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20405-26.pdf
+- Lam, E. J., Montofré, I. L., Álvarez, F. A., Gaete, N. F., Poblete, D. A., y Rojas, R. J. (2020). Methodology to prioritize Chilean tailings selection, according to their potential risks. *International Journal of Environmental Research and Public Health, 17*(11), 3948. https://doi.org/10.3390/ijerph17113948
+- Servicio Nacional de Geología y Minería. (2026). *Catastro de depósitos de relaves*. https://www.sernageomin.cl/catastro-relaves.html
+- Servicio Nacional de Geología y Minería. (2026). *Concesiones mineras* [Servicio de mapas]. Geoportal de Chile. https://geoportal.cl/geoportal/catalog/44158/concesiones-mineras
+- Superintendencia del Medio Ambiente. (2026). *IDE SMA* [Servicios de mapas: DGA, DOH, CNR y MMA]. https://ideserver.sma.gob.cl/arcgis/rest/services/IDE
+- Tobar, F. (2026). *Mapocho Emergencia*. https://mapocho-emergencia.cl/ (recopilación de muestras oficiales; se contrastaron el informe 405/26 y la minuta 12)
 - Álvarez Ossandón, J. (2026). *Derrame de Los Bronces: del río al mar* [Código y datos]. GitHub. https://github.com/jaossandon/geociencias-sig
 - Diario Financiero. (2026). *Los Bronces: cronología de las fallas, riesgos y posibles sanciones*. https://www.df.cl/empresas/mineria/los-bronces-cronologia-de-las-fallas-riesgos-y-posibles-sanciones
 - Emol. (2026, 23 de diciembre). *Eventual desborde del tranque Pérez Caldera*. https://www.emol.com/noticias/Nacional/2026/12/23/1220792/derrames-tranque-perez-caldera-mapocho.html

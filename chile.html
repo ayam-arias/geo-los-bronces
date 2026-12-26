@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chile: concesiones, relaves y agua · GeoIAN</title>
+<meta name="description" content="104.396 concesiones mineras y 828 depósitos de relaves de Chile junto a ríos, lagos, humedales y agua potable rural. Busque su comuna.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/lib/maplibre-gl.css"><link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/chile.css"></head>
+<body>
+<header><a href="./"><img src="assets/geoian-logo.svg" alt="GeoIAN, ir al visor"></a><div><h1>Chile: concesiones, relaves y agua</h1><p>Dónde coinciden la minería y los cuerpos de agua. Datos oficiales, cálculo propio.</p></div></header>
+<div id="mapa" aria-label="Mapa de Chile con concesiones mineras y relaves"></div>
+<div id="panel">
+<section class="aviso"><p><b>Una concesión no es una mina ni una fuente de contaminación.</b> Es un derecho sobre el subsuelo. Este mapa muestra coincidencia en el territorio, no daño ni predicción.</p></section>
+<section><h2><label for="q">Busque su comuna</label></h2><input id="q" list="lc" type="search" placeholder="Ejemplo: Andacollo" autocomplete="off"><datalist id="lc"></datalist><div id="ficha" aria-live="polite"></div></section>
+<section><h2>Capas</h2><div id="capas"></div><p class="nota" id="zoom"></p><div class="bot"><button id="base" type="button">Ver satélite</button><button id="todo" type="button">Todo Chile</button></div></section>
+<section><h2>Chile en cifras</h2><div class="cifra">
+<b>26,6 %</b><span>del territorio tiene al menos una concesión, constituida o en trámite</span>
+<b>104.396</b><span>concesiones: 64.576 de explotación y 18.647 de exploración constituidas, y 21.173 en trámite</span>
+<b>828</b><span>depósitos de relaves: 130 activos, 331 inactivos, 348 abandonados, 17 en construcción y 2 en revisión</span>
+<b>333</b><span>relaves a menos de 2 km de un río, un estero o un lago con nombre</span>
+<b>118</b><span>relaves a menos de 2 km de un sistema de agua potable rural; 71 cumplen ambas condiciones</span>
+<b>465</b><span>de 2.067 lagos y lagunas del catastro tocan alguna concesión</span></div></section>
+<section><h2>Por región</h2><div style="overflow-x:auto"><table id="tr"><thead><tr><th>Región</th><th>Con concesión</th><th>Relaves</th><th>Cerca de agua</th></tr></thead><tbody></tbody></table></div></section>
+<section><h2>Cómo se calculó</h2><ul>
+<li>La superficie con concesión se cuenta una sola vez, aunque haya varias superpuestas.</li>
+<li>La cercanía se mide en línea recta desde el borde del depósito. No sigue la pendiente: un relave cercano puede drenar hacia otro lado.</li>
+<li>Se usan 2 km como en <a href="https://doi.org/10.3390/ijerph17113948">Lam et al. (2020)</a>. La red de ríos de la DGA es de 2012 y excluye aquí las quebradas; el agua potable rural es de 2017.</li>
+<li>El servicio abierto de concesiones llega al 21-04-2026. No trae los pedimentos posteriores, como los anunciados en Itata en diciembre.</li>
+<li>El mapa no muestra titulares. Para trámites, consulte el <a href="https://appsngmaz.sernageomin.cl/catastro_SNGM/home/index">catastro de Sernageomin</a>.</li>
+<li>Los expedientes de la SMA son 185, iniciados hasta abril de 2025, e incluyen extracción de áridos.</li></ul></section>
+<section><h2>Siga con</h2><div class="bot"><a href="historia.html">La historia en mapas</a><a href="./">Visor Los Bronces</a><a href="entorno.html">Relaves RM, nieve y El Niño</a><a href="https://ayam-arias.github.io/chile-3d/">Chile 3D</a><a href="https://ayam-arias.github.io/geo-sqm/">SQM 3D</a><a href="https://ayam-arias.github.io/geo-cencosud/">Geo Cencosud</a><a href="https://ayam-arias.github.io">Portafolio</a></div></section>
+<footer><img src="assets/geoian-logo.svg" alt=""><p>GeoIAN · Ian Arias Carrasco, Ingeniero en Geomensura y Cartografía · <a href="https://github.com/ayam-arias/geo-los-bronces">Datos y código</a> · <a href="https://www.linkedin.com/in/ian-arias/">LinkedIn</a></p>
+<p>Fuentes: Sernageomin (concesiones, 21-04-2026; relaves, 2026), DGA (ríos y lagos), DOH (agua potable rural), MMA (humedales) y SMA (expedientes), consultadas el 26-12-2026.</p><p>Trabajo independiente con datos públicos; no es un documento oficial.</p></footer>
+</div>
+<script src="assets/lib/maplibre-gl.js"></script><script src="assets/lib/pmtiles.js"></script><script src="assets/chile.js"></script></body></html>

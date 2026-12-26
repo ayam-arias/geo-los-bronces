@@ -1,0 +1,10 @@
+.aviso{border-color:var(--ia-naranjo)}.aviso p{margin:0}
+#q{width:100%;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:9px;padding:11px 12px;font:inherit;font-size:16px}h2 label{cursor:pointer}
+#ficha:not(:empty){margin-top:12px}#ficha h3{margin:0 0 6px;font-size:17px}#ficha ul{margin:0}
+label.cap i.q{height:14px;width:16px;border:0;border-radius:3px;margin:0 3px}label.cap{min-height:40px}
+.grupo{color:var(--muted);font-size:13px;margin:10px 0 2px}.grupo:first-child{margin-top:0}
+#ley2{display:flex;height:12px;border-radius:4px;overflow:hidden;margin:4px 0 2px}#ley2 i{flex:1}.lr{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:7px 5px;border-bottom:1px solid var(--border)}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:600}td button{padding:4px 0;background:none;border:0;color:var(--accent);text-align:left;min-height:32px}
+.maplibregl-popup-content{background:var(--panel);color:var(--text);border-radius:10px;padding:13px 16px;font:14px/1.45 'Segoe UI',system-ui,sans-serif;max-height:300px;overflow:auto}.maplibregl-popup-tip{display:none}.maplibregl-popup-close-button{color:#fff;font-size:20px;padding:2px 9px}.maplibregl-popup-content dl{margin:6px 0 0}.maplibregl-popup-content dt{color:var(--muted);font-size:12px}.maplibregl-popup-content dd{margin:0 0 5px}
+#sinmapa{padding:30px;color:var(--muted)}
+.panel header{display:none}.panel body{grid-template-rows:1fr;grid-template-areas:"p m"}

@@ -91,3 +91,11 @@ Situación al 24-12-2026. Autor: Ian Arias Carrasco, Ingeniero en Geomensura y C
 - Puranoticia. (2026, 23 de diciembre). *Gobierno actualiza medidas y anuncia acciones legales*. https://puranoticia.pnt.cl/nacional/gobierno-actualiza-medidas-y-anuncia-acciones-legales-contra-anglo-american
 - Superintendencia del Medio Ambiente. (2026). *Expediente MP-016-2026*. https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536
 - Superintendencia del Medio Ambiente. (2026, 17 de diciembre). *Formulación de cargos, Rol D-310-2026*. https://snifa.sma.gob.cl/General/Descargar/2060100101657
+
+## Escala nacional (26-12-2026)
+1. **Concesiones.** Se descargaron 104.601 polígonos del servicio de Sernageomin en el Geoportal de Chile y se quitaron 205 en situación "eliminada". La fecha interna de los registros es el 21-04-2026. No se descargaron nombres ni RUT de titulares.
+2. **Superficie con concesión.** Por comuna se unieron los polígonos y se recortaron con el límite comunal, en una proyección de áreas equivalentes. Así, dos concesiones superpuestas cuentan una vez. Control: la superficie de los polígonos difiere menos de 0,3 % de las hectáreas declaradas.
+3. **Relaves.** Del catastro 2026 (839) se quitaron 11 "eliminados". La distancia va desde el borde del depósito hasta el cauce más cercano (río, estero o arroyo; DGA, 2012), el lago o embalse con nombre más cercano y el sistema de agua potable rural más cercano (DOH, 2017). Las quebradas quedan fuera: con ellas, 632 depósitos estarían a menos de 2 km.
+4. **Umbral.** 2 km, como Lam et al. (2020). Es una distancia en línea recta: no indica hacia dónde drena el depósito.
+5. **Muestras oficiales.** Las recopiló Mapocho Emergencia desde los informes de cada organismo. Se contrastaron 13 filas con dos documentos originales (DGA 405/26 y Achipia, minuta 12) y coincidieron todas.
+6. **Lo que no hace.** No predice derrames ni ordena depósitos por peligro. Faltan la pendiente, la estabilidad y el estado real de cada uno.
