@@ -14,6 +14,10 @@ Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descarga
 
 **Cómo se aborda la emergencia:** https://ayam-arias.github.io/geo-los-bronces/emergencia.html · **Método y fuente de cada capa:** [METODOLOGIA.md](METODOLOGIA.md)
 
+[![Carta A2 de Los Bronces al mar](docs/carta_los_bronces_vista.jpg)](docs/carta_los_bronces_A2.jpg)
+
+Carta A2 a escala 1:400.000, UTM 19 Sur, SIRGAS-Chile, hecha en ArcGIS Pro. [Abrir en tamaño completo](docs/carta_los_bronces_A2.jpg). Es un trabajo independiente; no es cartografía oficial del Estado.
+
 ![Mapa de la mina al mar](docs/mapa_mina_al_mar.jpg)
 
 ## Resultados
@@ -91,7 +95,7 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 - Las distancias son en línea recta y no siguen la pendiente. La red de ríos de la DGA es de 2012.
 
 ## Stack
-Leaflet, MapLibre, PMTiles, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `12` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
+Leaflet, MapLibre, PMTiles, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/14` y `16` descargan las capas nacionales, `18` las publica y `19` arma la carta A2. `scripts/09` a `12` publican las capas y arman el mapa; usan la variable de entorno `LOS_BRONCES` como carpeta de trabajo y archivos de la etapa anterior que no están en este repositorio.
 
 ## Fuentes
 - Achipia. (2026). *Minuta técnica de evaluación de riesgo N° 12*. https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-de-Evaluacion-de-Riesgo-N%C2%B012-1.pdf
