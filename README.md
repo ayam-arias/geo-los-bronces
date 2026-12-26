@@ -1,6 +1,6 @@
 # Los Bronces 2026: de la mina al mar
 
-![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-22d3ee) ![Datos](https://img.shields.io/badge/datos%20al-24--12--2026-ff8a1f)
+![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-21A9D8) ![Datos](https://img.shields.io/badge/datos%20al-24--12--2026-E8772A)
 
 Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descargas de la mina Los Bronces. Separa tres cosas que suelen mezclarse: **lo medido, lo modelado y lo que falta confirmar**.
 
@@ -79,8 +79,18 @@ Leaflet, Chart.js, Python, ArcGIS Pro (arcpy) y ArcGIS Online. `scripts/09` a `1
 ## Licencia y autoría
 Código: MIT. Los datos conservan las condiciones de su fuente; el trazado de los ríos deriva de OpenStreetMap (ODbL).
 
-GeoIAN · **Ian Arias Carrasco**, Ingeniero en Geomensura y Cartografía · [GitHub](https://github.com/ayam-arias) · [LinkedIn](https://www.linkedin.com/in/ian-arias-carrasco/) · [Portafolio](https://ayam-arias.github.io)
+GeoIAN · **Ian Arias Carrasco**, Ingeniero en Geomensura y Cartografía · [GitHub](https://github.com/ayam-arias) · [LinkedIn](https://www.linkedin.com/in/ian-arias/) · [Portafolio](https://ayam-arias.github.io)
 
 Otros visores: [Chile 3D](https://ayam-arias.github.io/chile-3d/) · [SQM 3D](https://ayam-arias.github.io/geo-sqm/) · [Geo Cencosud](https://ayam-arias.github.io/geo-cencosud/)
 
 Trabajo independiente con datos públicos; no es un documento oficial.
+
+## Uso de IA
+
+Parte del código y de los textos se desarrolló con asistencia de Claude (Anthropic). El autor es responsable del contenido.
+
+## Cómo citar
+
+Arias-Carrasco, I. (2026). *Los Bronces 2026: de la mina al mar* [Software]. GitHub. https://github.com/ayam-arias/geo-los-bronces
+
+GitHub también entrega la cita en APA y BibTeX con el botón "Cite this repository".
