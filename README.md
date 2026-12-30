@@ -1,6 +1,6 @@
 # Los Bronces 2026: de la mina al mar
 
-![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-21A9D8) ![Datos](https://img.shields.io/badge/datos%20al-26--12--2026-E8772A)
+![GeoIAN](https://img.shields.io/badge/GeoIAN-An%C3%A1lisis%20Geoespacial-21A9D8) ![Datos](https://img.shields.io/badge/datos%20al-29--12--2026-E8772A)
 
 Mapa del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descargas de la mina Los Bronces. Separa tres cosas que suelen mezclarse: **lo medido, lo modelado y lo que falta confirmar**.
 
@@ -24,10 +24,10 @@ Carta A2 a escala 1:400.000, UTM 19 Sur, SIRGAS-Chile, hecha en ArcGIS Pro. [Abr
 | Pregunta | Respuesta | Tipo |
 |---|---|---|
 | ¿Cuál es el valor más alto publicado en el Mapocho? | 95,25 mg/L de manganeso total en Los Almendros, 20-dic: 476 veces la norma de riego (0,2 mg/L) | Medido |
-| ¿Y en el San Francisco? | 178 mg/L, 3-dic: 890 veces la norma | Medido |
+| ¿Y en el San Francisco? | 214 mg/L en la confluencia La Disputada, 19-dic: 1.070 veces la norma (DGA, informe 429/26) | Medido |
 | ¿Cómo estaba el río antes? | Mediana de 0,64 mg/L en Los Almendros (octubre y noviembre) | Medido |
 | ¿Cuánto manganeso llegaría al mar? | 89 a 569 t (percentiles 5 a 95); extremos: 40 y 628 t | Modelado |
-| ¿Hay metales de la faena en el mar? | Sin resultados publicados al 23-dic | Sin confirmar |
+| ¿Hay metales de la faena en el mar? | 0,049 mg/L de manganeso disuelto en agua de mar, informado el 24-dic (Armada y Seremi de Salud) | Medido |
 | ¿Cuánta nieve se derritió en la cuenca del San Francisco? | De 62,6 a 39,4 km² con nieve entre el 8 y el 28-nov | Medición propia |
 | ¿Qué tan fuerte es El Niño? | +2,73 °C en septiembre-noviembre, el trimestre más alto de la serie de NOAA desde 1950 | Oficial |
 | ¿Cuántos relaves tiene la región? | 27: 7 activos, 11 inactivos y 9 abandonados | Oficial |
@@ -73,7 +73,7 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 | `data/relaves_rm.geojson` | Los 27 relaves de la Región Metropolitana y dos de Codelco Andina (Sernageomin, 2026) |
 | `data/glaciares.geojson` | 436 glaciares con su distancia a la minería (DGA, 2022) |
 | `data/nieve.json`, `data/nieve_noviembre.png` | Nieve del 8 y del 28-nov, Sentinel-2 |
-| `data/muestras_oficiales.csv` | 48 muestras de DGA, Achipia, SISS y Gobierno de Santiago, con enlace a cada informe |
+| `data/muestras_oficiales.csv` | 85 muestras de DGA, Achipia, SISS y Gobierno de Santiago, con enlace a cada informe |
 | `data/bocatomas_mapocho.geojson` | 23 tomas de riego del Mapocho (CNR). La orden de cierre habló de 19 |
 | `data/concesiones.pmtiles` | Concesiones vigentes y en trámite, sin nombres ni RUT de titulares (Sernageomin, 21-04-2026) |
 | `data/comunas_concesiones.geojson`, `resumen_regional.csv` | Superficie con concesión y relaves, por comuna y región |
@@ -83,13 +83,14 @@ Para repetir la revisión: `python scripts/verifica_modelo.py <carpeta del model
 | `data/clima.json` | Lluvia y nieve diarias (Open-Meteo) e índice de El Niño (NOAA) |
 
 ## Limitaciones
-- Los máximos del San Francisco llegan solo hasta el 17-dic: no incluyen la descarga del 19-dic.
+- La serie de la SMA del San Francisco llega al 17-dic; para el 19-dic se usan los informes de la DGA.
+- El 19-dic en Los Almendros la DGA midió 32,4 mg/L (14:50) y la SMA, vía prensa, 94,1: son muestras distintas y no se promedian.
 - Los análisis de la SMA los entrega la empresa, con un laboratorio acreditado.
 - Los valores del 18 al 20-dic se tomaron de Diario Financiero, que cita el expediente de la SMA. La hora solo se conoce para el 20-dic.
 - El Arrayán y Quinta Normal tienen ubicación aproximada.
 - La cercanía de un glaciar o relave indica exposición, no daño comprobado.
 - La lluvia y la nieve diarias son de modelos, no de pluviómetros.
-- Solo el pronóstico y la imagen de NASA se actualizan solos. El resto es una revisión al 26-12-2026.
+- Solo el pronóstico y la imagen de NASA se actualizan solos. El resto es una revisión al 29-12-2026.
 
 - El servicio abierto de concesiones llega al 21-04-2026. No incluye los pedimentos posteriores.
 - Las distancias son en línea recta y no siguen la pendiente. La red de ríos de la DGA es de 2012.

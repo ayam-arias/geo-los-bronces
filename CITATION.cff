@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Si usa este material, cítelo con estos datos."
 type: software
 title: "Los Bronces 2026: de la mina al mar"
-date-released: "2026-12-24"
+date-released: "2026-12-30"
 abstract: "Visor y datos del manganeso en los ríos San Francisco, Mapocho y Maipo tras las descargas de la mina Los Bronces. Separa lo medido, lo modelado y lo que falta confirmar."
 authors:
   - given-names: "Ian"

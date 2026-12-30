@@ -2,7 +2,7 @@
 
 Cómo se hicieron el visor, la ArcGIS Experience, el caso en Chile 3D y el mapa A3 de Los Bronces. Versión visual: https://ayam-arias.github.io/geo-los-bronces/emergencia.html
 
-Situación al 24-12-2026. Autor: Ian Arias Carrasco, Ingeniero en Geomensura y Cartografía (GeoIAN).
+Situación al 29-12-2026. Autor: Ian Arias Carrasco, Ingeniero en Geomensura y Cartografía (GeoIAN).
 
 ## Pasos
 1. **Reunir los datos.** Se descargaron capas oficiales de DGA, Sernageomin, SBAP, SISS y BCN, más OpenStreetMap y el relieve Copernicus GLO-30. *Herramientas: Python, servicios REST, Overpass.*
